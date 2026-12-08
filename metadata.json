@@ -1,0 +1,6 @@
+{
+  "name": "نموذج موقع خدمات الغسيل والعناية بالملابس",
+  "description": "نموذج عرض تجاري احترافي لمواقع خدمات الغسيل والكي والتنظيف الجاف والعناية بالمنسوجات للأفراد والمنشآت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
